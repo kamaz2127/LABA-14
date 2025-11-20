@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ПП-26 | Гура Елена | Завдання 2</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <h2>Завдання 2 Варіант 10</h2>
+
+    <script>
+        "use strict";
+
+        const ARRAY_SIZE = 15;
+        const VALUE_3N = 30; 
+        const arr = [];
+        
+        for (let i = 0; i < ARRAY_SIZE; i++) {
+            arr.push(Math.floor(Math.random() * 100) + 1);
+        }
+
+        document.write("<h3>Початковий масив:</h3>");
+        document.write(`<p>${arr.join(", ")}</p>`);
+
+        let minElement = arr[0];
+        let minIndex = 0;
+
+        for (let i = 1; i < arr.length; i++) {
+            if (arr[i] < minElement) {
+                minElement = arr[i];
+                minIndex = i;
+            }
+        }
+        
+        const lastIndex = arr.length - 1;
+        arr[lastIndex] = minElement; 
+
+        arr[minIndex] = VALUE_3N; 
+
+        document.write("<h3>Результат заміни:</h3>");
+        document.write(`<p>Мінімальний елемент (${minElement}) було переміщено в кінець масиву, а його місце зайняло число 30.</p>`);
+        document.write(`<p>${arr.join(", ")}</p>`);
+
+    </script>
+</body>
+</html>

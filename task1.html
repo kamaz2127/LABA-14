@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ПП-26 | Гура Елена | Завдання 1</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <h2>Завдання 1</h2>
+
+    <script>
+        "use strict";
+
+        const Treag = [];
+        for (let n = 1; n <= 10; n++) {
+            Treag.push(n * (n + 1) / 2);
+        }
+
+        document.write("<h3>Трикутні числа:</h3>");
+        document.write(`<p>${Treag.join("  ")}</p>`);
+
+        const kvd = [];
+        for (let n = 1; n <= 10; n++) {
+            kvd.push(n * n);
+        }
+
+        document.write("<h3>Квадрати чисел:</h3>");
+        document.write(`<p>${kvd.join(" ")}</p>`);
+
+        const rez = [...Treag, ...kvd];
+
+        document.write("<h3>Об'єднаний масив:</h3>");
+        document.write(`<p>${rez.join(", ")}</p>`);
+
+        rez.sort((a, b) => a - b).reverse();
+        
+        document.write("<h3>Масив, відсортований у зворотному порядку:</h3>");
+        document.write(`<p>${rez.join(", ")}</p>`);
+        
+    </script>
+</body>
+</html>
